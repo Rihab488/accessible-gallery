@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Accessible Photo Gallery</title>
+	<link rel="stylesheet" href="gallery.css">
+	<script src="gallery.js"></script>
+</head>
+<body onload="addTabFocus()">
+	<h1>Accessible Interactive Photo Gallery</h1>
+	
+	<div id="image">
+		Hover over or focus on an image below to display here.
+	</div>
+	
+	<img class="preview" alt="Dog wearing a bandana" src="https://amazonaws.com" onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()">
+	
+	<img class="preview" alt="Man with his dog" src="https://amazonaws.com" onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()">
+	
+	<img class="preview" alt="Young puppy sitting" src="https://amazonaws.com" onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+	<img class="preview" alt="Golden retriever smiling" src="https://unsplash.com" onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+	<img class="preview" alt="Cute pug wrapped in blanket" src="https://unsplash.com" onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+	<img class="preview" alt="Small puppy looking up" src="https://unsplash.com" onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+</body>
+</html>
